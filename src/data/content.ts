@@ -1,0 +1,332 @@
+export const meta = {
+  name: 'Rafael Boceanu',
+  role: 'Software Engineer',
+  tagline:
+    `Software engineer bridging game development and web engineering
+     • C#, Unity, C++, Unreal Engine 5, React/TypeScript`,
+  location: 'UK',
+  available: true,
+  email: 'mailto:rafaelboceanu@gmail.com',
+}
+
+export const stats = [
+  { num: '10+', label: 'Projects shipped' },
+  { num: 'MSc',  label: 'Games Dev · Distinction' },
+  { num: '2×',   label: 'Industries · games & enterprise' },
+]
+
+export const about = {
+  paragraphs: [
+    "I'm a software engineer with an MSc in Computer Games Development (Distinction) from Manchester Metropolitan University and a BSc in IT Management for Business from Loughborough University.",
+    "My work spans both game development and web engineering. I've worked on Unreal Engine 5 games at Active Fungus Studios and INFINITY27, worked with real-time data systems during my internship at the Haas F1 Team, and built a live travel app (Bocora) currently deployed as a PWA.",
+    "Previously I've worked in cloud and enterprise roles at Barclays UK (Go/AWS) and Oracle, which gives me a grounding in professional engineering culture that most games-track developers don't have.",
+    "I'm open to roles across game studios (C++/UE5) and software engineering teams (TypeScript/React), and I bring the same rigour to both.",
+  ],
+  stack: [
+    {
+      label: 'Game dev',
+      variant: 'green' as const,
+      tags: ['C++', 'Unreal Engine 5', 'C#', 'Unity', 'Blueprint'],
+    },
+    {
+      label: 'Web',
+      variant: 'blue' as const,
+      tags: ['TypeScript', 'React', 'Vite', 'Tailwind', 'Node.js'],
+    },
+    {
+      label: 'Infrastructure & tools',
+      variant: 'gray' as const,
+      tags: ['AWS', 'Go', 'Git', 'Agile', 'Android TWA'],
+    },
+    {
+      label: 'Education',
+      variant: 'green' as const,
+      tags: ['MSc Computer Games Dev — Distinction', 'BSc ITMB — Loughborough'],
+    },
+  ],
+}
+
+export type TagVariant = 'green' | 'blue' | 'gray'
+
+export interface ExperienceItem {
+  date: string
+  role: string
+  company: string
+  description: string
+  tags: { label: string; variant: TagVariant }[]
+}
+
+export const experience: ExperienceItem[] = [
+  {
+    date: 'Sep 2025 - Nov 2025',
+    role: 'Junior Software Developer (Contract)',
+    company: 'Smedley Group Advanced Technology',
+    description:
+      `• Designed and delivered real-time visualisation and data tools in C#, Python, and TypeScript, covering the full cycle from scoping requirements and prototyping through to production deployment. 
+       • Collaborated with engineering stakeholders across disciplines to ensure tools met operational requirements, communicating findings and progress clearly throughout.`,
+    tags: [
+      { label: 'C#', variant: 'green' },
+      { label: 'Python', variant: 'green' },
+      { label: 'TypeScript', variant: 'green' },
+      { label: 'Real-time systems', variant: 'gray' },      
+      { label: 'Motorsport', variant: 'gray' },
+    ],
+  },
+  {
+    date: 'Mar 2025 - May 2025',
+    role: 'Interactive Real-Time 3D Developer (Contract)',
+    company: 'INFINITY27',
+    description:
+     `• Integrated and refined gameplay prototypes in Unreal Engine 5, working directly in an existing production codebase on a proprietary title.
+      • Delivered production-ready features remotely within a creative cross-discipline team, participating in feedback and testing sessions to improve quality and workflow.
+      • Applied strong C++ and Blueprint skills to gameplay systems, including character mechanics, working to engine performance constraints.`,
+    tags: [
+      { label: 'C++', variant: 'green' },
+      { label: 'Blueprints', variant: 'green' },
+      { label: 'UE5', variant: 'gray' },
+    ]
+  },  
+  {
+    date: 'Jul 2023 - Jun 2024',
+    role: 'IT Support Intern',
+    company: 'Haas F1 Team',
+    description:
+      `• Automated IT and data operations workflows with PowerShell and Power Automate, reducing manual processes by 40%.
+       • Supported mission-critical systems used in race-day operations, ensuring infrastructure reliability and performance at scale.
+       • Worked daily with mission-critical, real-time systems supporting race operations`,
+    tags: [
+      { label: 'PowerShell', variant: 'green' },
+      { label: 'Power Automate', variant: 'green' },
+      { label: 'Real-time systems', variant: 'gray' },
+      { label: 'Motorsport', variant: 'gray' },
+    ],
+  },
+  {
+    date: 'Feb 2023 - May 2023',
+    role: 'Unity MR Programmer',
+    company: 'University of Manchester',
+    description:
+      `• Built a modular mixed-reality simulation in Unity (C#) for a live academic showcase, covering gameplay logic, UI and interactive experience design end-to-end.`,
+    tags: [
+      { label: 'C#', variant: 'green' },
+      { label: 'Unity', variant: 'green' },
+      { label: 'Mixed Reality', variant: 'gray' },
+    ]
+  },
+  {
+
+    date: 'Oct 2022 – Feb 2023',
+    role: 'Game Developer',
+    company: 'Active Fungus Studios',
+    description:
+      `• Developed gameplay features in Unreal Engine using C++ and Blueprints: camera systems, puzzle mini-games, and character controls.
+       • Participated in code review, discussed implementation approaches with the team, and iterated on solutions under tight deadlines in a remote agile environment.
+       • Investigated and resolved bugs across existing gameplay systems, communicating findings clearly with leads and implementing targeted fixes.`,
+    tags: [
+      { label: 'C++', variant: 'green' },
+      { label: 'Blueprints', variant: 'green' },
+      { label: 'UE5', variant: 'green' },
+      { label: 'Agile', variant: 'gray' },
+    ],
+  },
+  {
+    date: 'Aug 2021 – 2022',
+    role: 'Cloud Developer',
+    company: 'Barclays',
+    description:
+      `• Proactively learned Golang from scratch to deliver production systems on AWS, which gave me a real appreciation for picking up new languages quickly and working with senior engineers in a fast-paced Agile team.
+       • Developed solid grounding in code quality, design patterns and task management practices while shipping customer-facing features on schedule.`,
+    tags: [
+      { label: 'Go', variant: 'blue' },
+      { label: 'AWS', variant: 'blue' },
+      { label: 'Enterprise', variant: 'gray' },
+    ],
+  },
+  {
+    date: 'Jul 2019 - Jul 2020',
+    role: 'Cloud Solutions Architect',
+    company: 'Oracle',
+    description:
+      `• Supported the design and delivery of cloud-based solutions for public sector clients
+       • Contributed to system architecture design, requirements analysis, and solution implementation
+       • Delivered technical presentations and workshops, improving stakeholder understanding of complex systems
+       • Gained exposure to large-scale enterprise systems and infrastructure design`,
+    tags: [
+      { label: 'Cloud', variant: 'gray' },
+      { label: 'Enterprise pre-sales', variant: 'gray' },
+    ],
+  },
+]
+
+export interface Project {
+  label: string
+  title: string
+  description: string
+  tags: { label: string; variant: TagVariant }[]
+  category: 'game' | 'app'
+  href?: string
+  featured?: boolean
+  featuredExtra?: string
+  liveUrl?: string
+  badge?: string
+  youtubeId?: string
+}
+
+export const projects: Project[] = [
+  {
+    label: 'React · TypeScript · PWA',
+    title: 'Bocora',
+    category: 'app',
+    description:
+      'A travel budget and trip-tracking PWA built with React, TypeScript, and Vite. Deployed as a PWA web app. Features multi-currency expense tracking, SVG charts, REST Countries API integration, and AdMob monetisation.',
+    tags: [
+      { label: 'React', variant: 'blue' },
+      { label: 'TypeScript', variant: 'blue' },
+      { label: 'Vite', variant: 'blue' },
+      { label: 'Android TWA', variant: 'gray' },
+    ],
+    featured: true,
+    badge: 'Live',
+    featuredExtra:
+      'Full architectural design, component writing from scratch, born from a need I discovered while travelling myself. Solo project, fully live.',
+    liveUrl: 'https://bocora.vercel.app',
+    href: 'https://bocora.vercel.app',
+  },
+  {
+    label: 'Unreal Engine 5 · C++',
+    title: 'Dungeon Thief',
+    category: 'game',
+    description:
+      'Physics-based puzzle game with pick-up and weight mechanics.',
+    tags: [
+      { label: 'C++', variant: 'green' },
+      { label: 'UE5', variant: 'green' },
+    ],
+    href: 'https://github.com/RafaelBoceanu/dungeon-thief',
+    youtubeId: '9Y25jIaFYTw',
+  },
+  {
+    label: 'Unity · C#',
+    title: 'The Deserter',
+    category: 'game',
+    description:
+      'Third-person shooter built from scratch for my BSc Final Year Project. Full game loop, enemy AI, and combat system.',
+    tags: [
+      { label: 'C#', variant: 'green' },
+      { label: 'Unity', variant: 'green' },
+    ],
+    href: 'https://github.com/RafaelBoceanu/the-deserter',
+    youtubeId: 'dSp0RiyjPpg',
+  },
+  {
+    label: 'Unity · C#',
+    title: 'The Light Within',
+    category: 'game',
+    description:
+      'Unique game concept built around encouranging kindness and empathy. The player controls a light trapped inside a dark labyrinth. The light can\'t survive on its own and needs to be nurtured by the player\'s kindness, which is expressed through interactions with the NPCs.',
+    tags: [
+      { label: 'C#', variant: 'green' },
+      { label: 'Unity', variant: 'green' },
+    ],
+    href: 'https://github.com/RafaelBoceanu/the-light-within',
+    youtubeId: 'c1qARqYqaRc',
+  },
+  {
+    label: 'Unreal Engine 5 · C++',
+    title: 'Homeship',
+    category: 'game',
+    description:
+      'Space-themed game project developed in UE5. Focused on third-person projectile shooting, ragdoll, and enemy patrolling mechanics.',
+    tags: [
+      { label: 'C++', variant: 'green' },
+      { label: 'UE5', variant: 'green' },
+    ],
+    href: 'https://github.com/RafaelBoceanu/homeship',
+    youtubeId: 'ba_Wq4IJS-M',
+  },
+  {
+    label: 'Unreal Engine 5 · C++',
+    title: 'Up in the Sky',
+    category: 'game',
+    description:
+      'UE5 project focused on rotation mechanics and third-person character control.',
+    tags: [
+      { label: 'C++', variant: 'green' },
+      { label: 'UE5', variant: 'green' },
+    ],
+    href: 'https://github.com/RafaelBoceanu/up-in-the-sky',
+    youtubeId: 'SZN9yEwtW08',
+  },  
+  {
+    label: 'Unity · C#',
+    title: 'Hoopaholics',
+    category: 'game',
+    description:
+      'Basketball arcade game with escalating difficulty.',
+    tags: [
+      { label: 'C#', variant: 'green' },
+      { label: 'Unity', variant: 'green' },
+    ],
+    href: 'https://github.com/RafaelBoceanu/hoopaholics',
+    youtubeId: 'AifaRMMdAQQ',
+  },
+  {
+    label: 'Unity · C#',
+    title: 'Lone Gun',
+    category: 'game',
+    description:
+      'Prototype developed for the AI and Games Jam 2022. Top-down shooter with a focus on AI enemy system. Based on different states (patrol, chase, cover, retreat etc.), it makes the best decision for a given situation considering each enemy\'s stats',
+    tags: [
+      { label: 'C#', variant: 'green' },
+      { label: 'Unity', variant: 'green' },
+    ],
+    href: 'https://github.com/RafaelBoceanu/lone-gun',
+    youtubeId: 'iS_7OQftITc',
+  },
+  {
+    label: 'Unreal Engine 5 · C++',
+    title: 'Turret Destroyer',
+    category: 'game',
+    description:
+      'Small game focusing on projectile shooting mechanics and visual effects.',
+    tags: [
+      { label: 'C++', variant: 'green' },
+      { label: 'UE5', variant: 'green' },
+    ],
+    href: 'https://github.com/RafaelBoceanu/turret-destroyer',
+    youtubeId: 'iAoS4cjSh3M',
+  },
+  {
+    label: 'Unity · C#',
+    title: 'FlyBee',
+    category: 'game',
+    description:
+      'My first mobile game project. Simple  Flappy Bird-style game developed from scratch, including endless procedural level generation and physics system.',
+    tags: [
+      { label: 'C#', variant: 'green' },
+      { label: 'Unity', variant: 'green' },
+    ],
+    href: 'https://github.com/RafaelBoceanu/flybee',
+    youtubeId: 'WOcqqqAOBlE',
+  },
+  {
+    label: 'Unity · C#',
+    title: 'Sizemorphosis',
+    category: 'game',
+    description:
+      '"Sizemorphosis" is all about strategising your approach so your size fits the level best. Use the mouse scroll wheel to change the player\'s size.',
+    tags: [
+      { label: 'C#', variant: 'green' },
+      { label: 'Unity', variant: 'green' },
+    ],
+    href: 'https://github.com/RafaelBoceanu/sizemorphosis',
+    youtubeId: 'dI2iQKUgYBM',
+  },
+]
+
+export const links = {
+  linkedin: 'https://www.linkedin.com/in/rafael-boceanu/',
+  github:   'https://github.com/RafaelBoceanu',
+  itch:     'https://cheesyhills.itch.io',
+  bocora:   'https://bocora.vercel.app',
+}
