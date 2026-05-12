@@ -66,8 +66,8 @@ export const experience: ExperienceItem[] = [
        • Collaborated with engineering stakeholders across disciplines to ensure tools met operational requirements, communicating findings and progress clearly throughout.`,
     tags: [
       { label: 'C#', variant: 'green' },
-      { label: 'Python', variant: 'green' },
-      { label: 'TypeScript', variant: 'green' },
+      { label: 'Python', variant: 'blue' },
+      { label: 'TypeScript', variant: 'blue' },
       { label: 'Real-time systems', variant: 'gray' },      
       { label: 'Motorsport', variant: 'gray' },
     ],
@@ -95,8 +95,8 @@ export const experience: ExperienceItem[] = [
        • Supported mission-critical systems used in race-day operations, ensuring infrastructure reliability and performance at scale.
        • Worked daily with mission-critical, real-time systems supporting race operations`,
     tags: [
-      { label: 'PowerShell', variant: 'green' },
-      { label: 'Power Automate', variant: 'green' },
+      { label: 'PowerShell', variant: 'blue' },
+      { label: 'Power Automate', variant: 'blue' },
       { label: 'Real-time systems', variant: 'gray' },
       { label: 'Motorsport', variant: 'gray' },
     ],
