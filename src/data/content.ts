@@ -324,6 +324,54 @@ export const projects: Project[] = [
   },
 ]
 
+export interface CertBadge {
+  type: 'credly'
+  id: string
+}
+
+export interface Certificate {
+  title: string
+  issuer: string
+  date: string
+  href: string
+  tags: { label: string; variant: TagVariant }[]
+  badge?: CertBadge
+}
+
+export const certificates: Certificate[] = [
+  {
+    title: 'Interactive Real-Time 3D (iRT3D)',
+    issuer: 'INFINITY27 · UK Government Skills Bootcamp',
+    date: 'Mar 2025',
+    href: 'https://www.linkedin.com/in/rafael-boceanu/overlay/Certifications/1804364481/treasury/?profileId=ACoAACR8dgEB5P2F6ogj9ZDgOMcOjMZxMX2dXEM',
+    tags: [
+      {label: 'UE5', variant: 'green'},
+      {label: 'Real-Time 3D', variant: 'gray'},
+    ],
+  },
+  {
+    title: 'Unreal Engine 5 C++ Developer: Learn C++ & Make Video Games',
+    issuer: 'Udemy',
+    date: 'Apr 2023',
+    href: 'https://www.udemy.com/certificate/UC-4dbbaac7-fb7c-4638-be09-66075a1bdd18/',
+    tags: [
+      { label: 'C++', variant: 'green' },
+      { label: 'UE5', variant: 'green' },
+    ],
+  },
+  {
+    title: 'Unity Certified User: Programmer',
+    issuer: 'Unity Technologies',
+    date: 'Apr 2023',
+    href: 'https://www.credly.com/badges/50975afe-e58c-4c92-8c5e-3805a1dda9ca',
+    badge: { type: 'credly', id: '50975afe-e58c-4c92-8c5e-3805a1dda9ca' },
+    tags: [
+      { label: 'Unity', variant: 'green' },
+      { label: 'C#', variant: 'green' },
+    ],
+  },
+]
+
 export const links = {
   linkedin: 'https://www.linkedin.com/in/rafael-boceanu/',
   github:   'https://github.com/RafaelBoceanu',
