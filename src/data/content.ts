@@ -174,7 +174,7 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    label: 'React · TypeScript · PWA',
+    label: 'React · TypeScript · Vite · PWA',
     title: 'Bocora',
     category: 'app',
     description:
@@ -190,7 +190,26 @@ export const projects: Project[] = [
     featuredExtra:
       'Full architectural design, component writing from scratch, born from a need I discovered while travelling myself. Solo project, fully live.',
     liveUrl: 'https://bocora.vercel.app',
-    href: 'https://bocora.vercel.app',
+    href: 'https://github.com/RafaelBoceanu/bocora-budget-tracker',
+  },
+  {
+    label: 'React · TypeScript · Vite · Python',
+    title: 'F1 Telemetry Dashboard',
+    category: 'app',
+    description:
+      'Interactive F1 race telemetry visualiser built out of passion for F1 and real-time data systems. The idea came from my previous roles in motorsport and was born out of a desire to visualise and interact with the rich telemetry data generated during F1 races.',
+    tags: [
+      { label: 'React', variant: 'blue' },
+      { label: 'TypeScript', variant: 'blue' },
+      { label: 'Vite', variant: 'blue' },
+      { label: 'Python', variant: 'blue' },
+    ],
+    featured: true,
+    badge: 'Live',
+    featuredExtra:
+      'I developed this small project from scratch with React, TypeScript and Python (FastAPI, FastF1). It consumes live data from the FastF1 API, which provides real-time telemetry and session data, and visualises it in an interactive dashboard. The project is currently deployed as a live web app.',
+    liveUrl: 'https://f1-telemetry-sigma.vercel.app',
+    href: 'https://github.com/RafaelBoceanu/f1-telemetry',
   },
   {
     label: 'Unreal Engine 5 · C++',

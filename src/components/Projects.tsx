@@ -40,17 +40,30 @@ function FeaturedCard({ p }: { p: Project }) {
         <div>
           <p className={styles.stackLabel} style={{ marginBottom: '0.75rem' }}>What I built</p>
           <p className={styles.desc} style={{ fontSize: '12px' }}>{p.featuredExtra}</p>
-          {p.liveUrl && (
-            <a
-              href={p.liveUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-secondary"
-              style={{ marginTop: '1.5rem', fontSize: '11px' }}
-            >
-              Visit {p.liveUrl.replace('https://', '')} ↗
-            </a>
-          )}
+          <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap', marginTop: '1.5rem' }}>
+            {p.liveUrl && (
+              <a
+                href={p.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-secondary"
+                style={{ marginTop: '1.5rem', fontSize: '11px' }}
+              >
+                Visit {p.liveUrl.replace('https://', '')} ↗
+              </a>
+            )}
+            {p.href && (
+              <a
+                href={p.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-secondary"
+                style={{ marginTop: '1.5rem',fontSize: '11px' }}
+              >
+                GitHub Project ↗
+              </a>
+            )}
+          </div>
         </div>
       </div>
     </div>
@@ -77,7 +90,7 @@ function ProjectCard({ p }: { p: Project }) {
             rel="noopener noreferrer"
             className={styles.cardLink}
           >
-            View project ↗
+            GitHub Project ↗
           </a>
         )}
       </div>
@@ -87,14 +100,14 @@ function ProjectCard({ p }: { p: Project }) {
  
 function CategorySection({ title, items }: { title: string; items: Project[] }) {
   if (items.length === 0) return null
-  const featured = items.find(p => p.featured)
+  const featured = items.filter(p => p.featured)
   const rest = items.filter(p => !p.featured)
  
   return (
     <div className={styles.category}>
       <h3 className={styles.categoryTitle}>{title}</h3>
       <div className={styles.grid}>
-        {featured && <FeaturedCard p={featured} />}
+        {featured.map(p => <FeaturedCard key={p.title} p={p} />)}
         {rest.map(p => <ProjectCard key={p.title} p={p} />)}
       </div>
     </div>

@@ -5,8 +5,6 @@ const contactLinks = [
   { label: '', value: 'Email',         href: 'mailto:rafaelboceanu@gmail.com' },
   { label: '', value: 'LinkedIn',      href: links.linkedin },
   { label: '', value: 'GitHub',        href: links.github },
-  { label: '', value: 'Published Games', href: links.itch },
-  { label: '', value: 'Bocora - Travel Budget Tracker',    href: links.bocora },
 ]
 
 export default function Contact() {
