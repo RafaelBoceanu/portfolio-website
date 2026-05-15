@@ -212,6 +212,28 @@ export const projects: Project[] = [
     href: 'https://github.com/RafaelBoceanu/f1-telemetry',
   },
   {
+    label: 'Next.js · React · TypeScript',
+    title: 'Atlas in your Pocket',
+    category: 'app',
+    description:
+      'An interactive world atlas that lets users explore countries, view details, and navigate across borders through a responsive map interface.',
+    tags: [
+      { label: 'Next.js', variant: 'blue' },
+      { label: 'React', variant: 'blue' },
+      { label: 'TypeScript', variant: 'blue' },
+      { label: 'Leaflet', variant: 'green' },
+      { label: 'Zustand', variant: 'green' },
+      { label: 'GeoJSON', variant: 'green' },
+      { label: 'REST API', variant: 'gray' },
+    ],
+    featured: true,
+    badge: 'Live',
+    featuredExtra:
+      'Built with Next.js (App Router) and React, using TypeScript for type safety. State management handled with Zustand. Interactive mapping implemented using Leaflet with GeoJSON data, and country information sourced from the REST Countries API. Includes bidirectional sync between map interactions and UI state.',
+    liveUrl: 'https://atlas-in-your-pocket.vercel.app',
+    href: 'https://github.com/RafaelBoceanu/pocket-atlas',
+  },
+  {
     label: 'Unreal Engine 5 · C++',
     title: 'Dungeon Thief',
     category: 'game',
