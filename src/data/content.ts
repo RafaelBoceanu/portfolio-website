@@ -359,12 +359,27 @@ export interface Certificate {
 
 export const certificates: Certificate[] = [
   {
+    title: 'Building with the Claude API',
+    issuer: 'Anthropic Education',
+    date: 'May 2026',
+    href: 'https://verify.skilljar.com/c/myqu8gs5zvpw',
+    tags: [
+      {label: 'Python', variant: 'blue'},
+      {label: 'Anthropic Claude', variant: 'blue'},
+      {label: 'Model Context Protocol (MCP)', variant: 'blue'},
+      {label: 'Retrieval-Augmented Generation (RAG)', variant: 'blue'},
+      {label: 'Prompt Engineering', variant: 'gray'},
+      {label: 'AI Agent Architecture', variant: 'gray'},
+    ],
+  },
+  {
     title: 'Interactive Real-Time 3D (iRT3D)',
     issuer: 'INFINITY27 · UK Government Skills Bootcamp',
     date: 'Mar 2025',
     href: 'https://www.linkedin.com/in/rafael-boceanu/overlay/Certifications/1804364481/treasury/?profileId=ACoAACR8dgEB5P2F6ogj9ZDgOMcOjMZxMX2dXEM',
     tags: [
       {label: 'UE5', variant: 'green'},
+      {label: 'C++', variant: 'green'},
       {label: 'Real-Time 3D', variant: 'gray'},
     ],
   },
@@ -374,8 +389,8 @@ export const certificates: Certificate[] = [
     date: 'Apr 2023',
     href: 'https://www.udemy.com/certificate/UC-4dbbaac7-fb7c-4638-be09-66075a1bdd18/',
     tags: [
-      { label: 'C++', variant: 'green' },
       { label: 'UE5', variant: 'green' },
+      { label: 'C++', variant: 'green' },
     ],
   },
   {
