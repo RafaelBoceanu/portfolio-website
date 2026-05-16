@@ -381,6 +381,19 @@ export interface Certificate {
 
 export const certificates: Certificate[] = [
   {
+    title: 'AI Fluency: Framework & Foundations',
+    issuer: 'Anthropic Education',
+    date: 'May 2026',
+    href: 'https://verify.skilljar.com/c/nnotjj9k6vf8',
+    tags: [
+      {label: 'Generative AI', variant: 'gray'},
+      {label: 'Prompt Engineering', variant: 'gray'},
+      {label: 'AI Ethics', variant: 'gray'},
+      {label: 'Artificial Intelligence (AI)', variant: 'gray'},
+      {label: 'Human-AI Collaboration', variant: 'gray'},
+    ],
+  },
+  {
     title: 'Building with the Claude API',
     issuer: 'Anthropic Education',
     date: 'May 2026',
