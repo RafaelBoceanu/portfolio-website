@@ -212,6 +212,25 @@ export const projects: Project[] = [
     href: 'https://github.com/RafaelBoceanu/f1-telemetry',
   },
   {
+    label: 'Python · scikit-learn · XGBoost · pandas',
+    title: 'F1 Race Prediction Model',
+    category: 'app',
+    description:
+      'A machine learning system that predicts Formula 1 race outcomes using historical data from 2015-2026. Built out of the same passion for F1 and data that drove the telemetry dashboard, this project focuses on feature engineering and model comparison rather than visualisation',
+    tags: [
+      { label: 'Python', variant: 'blue' },
+      { label: 'scikit-learn', variant: 'green' },
+      { label: 'XGBoost', variant: 'green' },
+      { label: 'pandas', variant: 'green' },
+      { label: 'Jupyter', variant: 'gray' },
+    ],
+    featured: true,
+    badge: 'Open Source',
+    featuredExtra:
+      'Fetches and engineers 10 predictive features per driver per race (rolling form, reliability, circuit history, constructor strength) from a custom data pipeline built on f1api.dev. Trains and compares Logistic Regression, Random Forest, Gradient Boosting, and XGBoost models, selecting the best performer for each prediction target.',
+    href: 'https://github.com/RafaelBoceanu/f1-race-prediction',
+  },
+  {
     label: 'Next.js · React · TypeScript',
     title: 'Atlas in your Pocket',
     category: 'app',
