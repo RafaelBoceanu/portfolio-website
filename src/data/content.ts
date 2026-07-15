@@ -253,6 +253,26 @@ export const projects: Project[] = [
     href: 'https://github.com/RafaelBoceanu/pocket-atlas',
   },
   {
+    label: 'Python · FastAPI · FastF1 · XGBoost · React · TypeScript',
+    title: 'Pit Wall: F1 Strategy Tool',
+    category: 'app',
+    description:
+      'A strategy tool that drafts a pit plan for any circuit from its historical race data. Where the prediction model asks who will win, this asks how to win: it fits tyre degradation curves from real timing data, then brute-forces and ranks every legal stint plan the way a pit wall would',
+    tags: [
+      { label: 'Python', variant: 'blue' },
+      { label: 'React', variant: 'blue' },
+      { label: 'TypeScript', variant: 'blue' },
+      { label: 'FastAPI', variant: 'green' },
+      { label: 'FastF1', variant: 'green' },
+      { label: 'XGBoost', variant: 'green'},
+    ],
+    featured: true,
+    badge: 'Open Source',
+    featuredExtra:
+      'Pulls multiple editions of a Grand Prix via FastF1, fits per-compound degradation curves, and extracts pit loss and safety-car frequency from real timing data. Ranks every legal stint plan against constraints derived from what teams actually run at that circuit, with a stop-risk penalty so extra stops must earn their place. Flags compounds with data too thin to model reliably rather than presenting a confident wrong number, and cross-checks each plan against historical practice with an XGBoost validation layer.',
+    href: 'https://github.com/RafaelBoceanu/f1-pit-strategy',
+  },
+  {
     label: 'Unreal Engine 5 · C++',
     title: 'Dungeon Thief',
     category: 'game',
