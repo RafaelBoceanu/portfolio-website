@@ -2,17 +2,16 @@ export const meta = {
   name: 'Rafael Boceanu',
   role: 'Software Engineer',
   tagline:
-    `Software engineer bridging game development and web engineering
-     • C#, Unity, C++, Unreal Engine 5, React/TypeScript`,
+    `Software engineer across game development, web, and cloud · C++, Unreal Engine 5, React/TypeScript, Go/AWS`,
   location: 'UK',
   available: true,
   email: 'mailto:rafaelboceanu@gmail.com',
 }
 
 export const stats = [
-  { num: '10+', label: 'Projects shipped' },
+  { num: '40%', label: 'Manual processes automated · Haas F1 Team' },
   { num: 'MSc',  label: 'Games Dev · Distinction' },
-  { num: '2×',   label: 'Industries · games & enterprise' },
+  { num: '3+',   label: 'Live apps deployed · React/Go/Python' },
 ]
 
 export const about = {
@@ -41,7 +40,7 @@ export const about = {
     {
       label: 'Education',
       variant: 'green' as const,
-      tags: ['MSc Computer Games Dev — Distinction', 'BSc ITMB — Loughborough'],
+      tags: ['MSc Computer Games Dev (Distinction), Manchester Metropolitan University', 'BSc ITMB, Loughborough University'],
     },
   ],
 }
@@ -115,7 +114,7 @@ export const experience: ExperienceItem[] = [
   },
   {
 
-    date: 'Oct 2022 – Feb 2023',
+    date: 'Oct 2022 - Feb 2023',
     role: 'Game Developer',
     company: 'Active Fungus Studios',
     description:
@@ -130,7 +129,7 @@ export const experience: ExperienceItem[] = [
     ],
   },
   {
-    date: 'Aug 2021 – 2022',
+    date: 'Aug 2021 - Sep 2022',
     role: 'Cloud Developer',
     company: 'Barclays',
     description:
@@ -178,7 +177,7 @@ export const projects: Project[] = [
     title: 'Bocora',
     category: 'app',
     description:
-      'A travel budget and trip-tracking PWA built with React, TypeScript, and Vite. Deployed as a PWA web app. Features multi-currency expense tracking, SVG charts, REST Countries API integration, and AdMob monetisation.',
+      'A travel budget and trip-tracking PWA built with React, TypeScript, and Vite. Deployed as a PWA web app. Features multi-currency expense tracking, SVG charts, REST Countries API integration.',
     tags: [
       { label: 'React', variant: 'blue' },
       { label: 'TypeScript', variant: 'blue' },
@@ -188,7 +187,7 @@ export const projects: Project[] = [
     featured: true,
     badge: 'Live',
     featuredExtra:
-      'Full architectural design, component writing from scratch, born from a need I discovered while travelling myself. Solo project, fully live.',
+      'Built solo end to end. Offline-first PWA architecture, every component written from scratch, then packaged for Android as a TWA via Bubblewrap. Handles multi-currency expense tracking with live conversion, SVG-rendered spending charts, and REST Countries integration for per-country context. Born from a need I hit while travelling myself.',
     liveUrl: 'https://bocora.vercel.app',
     href: 'https://github.com/RafaelBoceanu/bocora-budget-tracker',
   },
@@ -212,25 +211,6 @@ export const projects: Project[] = [
     href: 'https://github.com/RafaelBoceanu/f1-telemetry',
   },
   {
-    label: 'Python · scikit-learn · XGBoost · pandas',
-    title: 'F1 Race Prediction Model',
-    category: 'app',
-    description:
-      'A machine learning system that predicts Formula 1 race outcomes using historical data from 2015-2026. Built out of the same passion for F1 and data that drove the telemetry dashboard, this project focuses on feature engineering and model comparison rather than visualisation',
-    tags: [
-      { label: 'Python', variant: 'blue' },
-      { label: 'scikit-learn', variant: 'green' },
-      { label: 'XGBoost', variant: 'green' },
-      { label: 'pandas', variant: 'green' },
-      { label: 'Jupyter', variant: 'gray' },
-    ],
-    featured: true,
-    badge: 'Open Source',
-    featuredExtra:
-      'Fetches and engineers 10 predictive features per driver per race (rolling form, reliability, circuit history, constructor strength) from a custom data pipeline built on f1api.dev. Trains and compares Logistic Regression, Random Forest, Gradient Boosting, and XGBoost models, selecting the best performer for each prediction target.',
-    href: 'https://github.com/RafaelBoceanu/f1-race-prediction',
-  },
-  {
     label: 'Next.js · React · TypeScript',
     title: 'Atlas in your Pocket',
     category: 'app',
@@ -248,7 +228,7 @@ export const projects: Project[] = [
     featured: true,
     badge: 'Live',
     featuredExtra:
-      'Built with Next.js (App Router) and React, using TypeScript for type safety. State management handled with Zustand. Interactive mapping implemented using Leaflet with GeoJSON data, and country information sourced from the REST Countries API. Includes bidirectional sync between map interactions and UI state.',
+      'Built with Next.js (App Router) and React, TypeScript throughout, with Leaflet and GeoJSON for the mapping layer, REST Countries for the data, and Zustand holding state. The piece I am proudest of is the bidirectional sync between the map and the UI: click a country or click its panel entry and both stay in lockstep, without a re-render storm.',
     liveUrl: 'https://atlas-in-your-pocket.vercel.app',
     href: 'https://github.com/RafaelBoceanu/pocket-atlas',
   },
@@ -271,6 +251,44 @@ export const projects: Project[] = [
     featuredExtra:
       'Pulls multiple editions of a Grand Prix via FastF1, fits per-compound degradation curves, and extracts pit loss and safety-car frequency from real timing data. Ranks every legal stint plan against constraints derived from what teams actually run at that circuit, with a stop-risk penalty so extra stops must earn their place. Flags compounds with data too thin to model reliably rather than presenting a confident wrong number, and cross-checks each plan against historical practice with an XGBoost validation layer.',
     href: 'https://github.com/RafaelBoceanu/f1-pit-strategy',
+  },
+  {
+    label: 'Python · scikit-learn · XGBoost · pandas',
+    title: 'F1 Race Prediction Model',
+    category: 'app',
+    description:
+      'A machine learning system that predicts Formula 1 race outcomes using historical data from 2015-2026. Built out of the same passion for F1 and data that drove the telemetry dashboard, this project focuses on feature engineering and model comparison rather than visualisation',
+    tags: [
+      { label: 'Python', variant: 'blue' },
+      { label: 'scikit-learn', variant: 'green' },
+      { label: 'XGBoost', variant: 'green' },
+      { label: 'pandas', variant: 'green' },
+      { label: 'Jupyter', variant: 'gray' },
+    ],
+    featured: true,
+    badge: 'Open Source',
+    featuredExtra:
+      'Fetches and engineers 10 predictive features per driver per race (rolling form, reliability, circuit history, constructor strength) from a custom data pipeline built on f1api.dev. Trains and compares Logistic Regression, Random Forest, Gradient Boosting, and XGBoost models, selecting the best performer for each prediction target.',
+    href: 'https://github.com/RafaelBoceanu/f1-race-prediction',
+  },
+  {
+    label: 'C++ · React · TypeScript · Stockfish',
+    title: 'Chess Trainer',
+    category: 'app',
+    description:
+      'A chess training tool built around a C++ rules engine I wrote from scratch, with legal move generation, check and checkmate detection, and full game-state handling, wired to Stockfish over the UCI protocol for analysis. A React/TypeScript review panel walks you back through a game move by move, so you can see where a line went wrong rather than just being handed an eval.',
+    tags: [
+      { label: 'C++', variant: 'green' },
+      { label: 'React', variant: 'blue' },
+      { label: 'TypeScript', variant: 'blue' },
+      { label: 'Stockfish', variant: 'green' },
+      { label: 'UCI', variant: 'gray' },
+    ],
+    featured: true,
+    badge: 'Open Source',
+    featuredExtra:
+      'The rules engine is mine end to end rather than a library drop-in, which meant owning the edge cases most engines hide: castling rights, en passant, and promotion all handled explicitly. Stockfish runs over UCI, and its analysis is translated into per-move feedback in the review panel. The hardest part was that review layer, reconciling my engine\'s game state with Stockfish\'s evaluation at every ply so the walkthrough stays accurate as you step backward and forward through a game.',
+    href: 'https://github.com/RafaelBoceanu/chess-trainer',
   },
   {
     label: 'Unreal Engine 5 · C++',
@@ -419,6 +437,26 @@ export interface Certificate {
 }
 
 export const certificates: Certificate[] = [
+   {
+    title: 'AI Fundamentals',
+    issuer: 'IBM SkillsBuild',
+    date: 'Aug 2026',
+    href: 'https://www.credly.com/earner/earned/badge/c8ae7f2f-c2d2-4d34-8a01-7880deda46a3',
+    badge: { type: 'credly', id: 'c8ae7f2f-c2d2-4d34-8a01-7880deda46a3' },
+    tags: [
+      { label: 'Artificial Intelligence (AI)', variant: 'blue' },
+      { label: 'Machine Learning', variant: 'blue' },
+      { label: 'Deep Learning', variant: 'blue' },
+      { label: 'Artificial Neural Networks', variant: 'blue' },
+      { label: 'Natural Language Processing (NLP)', variant: 'blue' },
+      { label: 'Computer Vision', variant: 'blue' },
+      { label: 'AI Applications', variant: 'gray' },
+      { label: 'AI Capabilities', variant: 'gray' },
+      { label: 'AI Ethics', variant: 'gray' },
+      { label: 'Chatbots', variant: 'gray' },
+      { label: 'Watson Studio', variant: 'gray' },
+    ],
+  },
   {
     title: 'AI Fluency: Framework & Foundations',
     issuer: 'Anthropic Education',
