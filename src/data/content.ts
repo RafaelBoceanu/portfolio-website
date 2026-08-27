@@ -438,7 +438,7 @@ export interface Certificate {
 
 export const certificates: Certificate[] = [
   {
-    title: 'Azure AI Fundamentals',
+    title: 'Microsoft Certified: Azure AI Fundamentals',
     issuer: 'Microsoft',
     date: 'Aug 2026',
     href: 'https://learn.microsoft.com/en-gb/users/rafaelboceanu/credentials/certification/azure-ai-fundamentals?tab=credentials-tab',
@@ -452,21 +452,6 @@ export const certificates: Certificate[] = [
       { label: 'AI Applications', variant: 'gray' },
       { label: 'AI Capabilities', variant: 'gray' },
       { label: 'AI Ethics', variant: 'gray' },
-    ],
-  },
-  {
-    title: 'Data Analytics Essentials',
-    issuer: 'Cisco Networking Academy',
-    date: 'Aug 2026',
-    href: 'https://www.credly.com/badges/541751ff-0cff-4671-9613-2a652fecca17/public_url',
-    badge: { type: 'credly', id: '541751ff-0cff-4671-9613-2a652fecca17' },
-    tags: [
-      { label: 'Data Analytics', variant: 'blue' },
-      { label: 'Data Architecture', variant: 'blue' },
-      { label: 'Relational Databases', variant: 'blue' },
-      { label: 'Microsoft Excel', variant: 'green' },
-      { label: 'SQL', variant: 'green' },
-      { label: 'Tableau', variant: 'green' },
     ],
   },
   {
@@ -495,9 +480,9 @@ export const certificates: Certificate[] = [
     date: 'May 2026',
     href: 'https://verify.skilljar.com/c/nnotjj9k6vf8',
     tags: [
-      {label: 'Generative AI', variant: 'gray'},
-      {label: 'Prompt Engineering', variant: 'gray'},
-      {label: 'AI Ethics', variant: 'gray'},
+      {label: 'Generative AI', variant: 'blue'},
+      {label: 'Prompt Engineering', variant: 'blue'},
+      {label: 'AI Ethics', variant: 'blue'},
       {label: 'Artificial Intelligence (AI)', variant: 'gray'},
       {label: 'Human-AI Collaboration', variant: 'gray'},
     ],
@@ -514,6 +499,21 @@ export const certificates: Certificate[] = [
       {label: 'Retrieval-Augmented Generation (RAG)', variant: 'blue'},
       {label: 'Prompt Engineering', variant: 'gray'},
       {label: 'AI Agent Architecture', variant: 'gray'},
+    ],
+  },
+  {
+    title: 'Data Analytics Essentials',
+    issuer: 'Cisco Networking Academy',
+    date: 'Aug 2026',
+    href: 'https://www.credly.com/badges/541751ff-0cff-4671-9613-2a652fecca17/public_url',
+    badge: { type: 'credly', id: '541751ff-0cff-4671-9613-2a652fecca17' },
+    tags: [
+      { label: 'Data Analytics', variant: 'blue' },
+      { label: 'Data Architecture', variant: 'blue' },
+      { label: 'Relational Databases', variant: 'blue' },
+      { label: 'Microsoft Excel', variant: 'green' },
+      { label: 'SQL', variant: 'green' },
+      { label: 'Tableau', variant: 'green' },
     ],
   },
   {
