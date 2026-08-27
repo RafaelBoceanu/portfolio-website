@@ -441,7 +441,7 @@ export const certificates: Certificate[] = [
     title: 'Microsoft Certified: Azure AI Fundamentals',
     issuer: 'Microsoft',
     date: 'Aug 2026',
-    href: 'https://learn.microsoft.com/en-gb/users/rafaelboceanu/credentials/certification/azure-ai-fundamentals?tab=credentials-tab',
+    href: 'https://learn.microsoft.com/api/credentials/share/en-gb/RafaelBoceanu/8C938768F5E6BEB5?sharingId=B5E3D046BE201D77',
     tags: [
       { label: 'Artificial Intelligence (AI)', variant: 'blue' },
       { label: 'Microsoft Azure', variant: 'blue' },
