@@ -437,7 +437,39 @@ export interface Certificate {
 }
 
 export const certificates: Certificate[] = [
-   {
+  {
+    title: 'Azure AI Fundamentals',
+    issuer: 'Microsoft',
+    date: 'Aug 2026',
+    href: 'https://learn.microsoft.com/en-gb/users/rafaelboceanu/credentials/certification/azure-ai-fundamentals?tab=credentials-tab',
+    tags: [
+      { label: 'Artificial Intelligence (AI)', variant: 'blue' },
+      { label: 'Microsoft Azure', variant: 'blue' },
+      { label: 'Azure AI Foundry', variant: 'blue' },
+      { label: 'Generative AI', variant: 'blue' },
+      { label: 'Natural Language Processing (NLP)', variant: 'blue' },
+      { label: 'Computer Vision', variant: 'blue' },
+      { label: 'AI Applications', variant: 'gray' },
+      { label: 'AI Capabilities', variant: 'gray' },
+      { label: 'AI Ethics', variant: 'gray' },
+    ],
+  },
+  {
+    title: 'Data Analytics Essentials',
+    issuer: 'Cisco Networking Academy',
+    date: 'Aug 2026',
+    href: 'https://www.credly.com/badges/541751ff-0cff-4671-9613-2a652fecca17/public_url',
+    badge: { type: 'credly', id: '541751ff-0cff-4671-9613-2a652fecca17' },
+    tags: [
+      { label: 'Data Analytics', variant: 'blue' },
+      { label: 'Data Architecture', variant: 'blue' },
+      { label: 'Relational Databases', variant: 'blue' },
+      { label: 'Microsoft Excel', variant: 'green' },
+      { label: 'SQL', variant: 'green' },
+      { label: 'Tableau', variant: 'green' },
+    ],
+  },
+  {
     title: 'AI Fundamentals',
     issuer: 'IBM SkillsBuild',
     date: 'Aug 2026',
